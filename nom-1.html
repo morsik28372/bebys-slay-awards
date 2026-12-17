@@ -5,10 +5,152 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ЗАВОЗ ГОДА — BEBYS SLAY 2026</title>
     <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Дополнительные стили для страницы номинации */
+        .page-header {
+            text-align: center;
+            padding-top: 40px;
+        }
+        
+        .participants-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .participant-card {
+            background: rgba(75, 0, 130, 0.4);
+            border: 2px solid #9d4edd;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .participant-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(157, 78, 221, 0.5);
+        }
+
+        .photo-placeholder {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #7b2cbf, #c77dff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+            border: 3px solid #e0aaff;
+            overflow: hidden;
+        }
+
+        .photo-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .participant-name {
+            font-size: 1.4rem;
+            color: #e0aaff;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .vote-participant-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(45deg, #7b2cbf, #c77dff);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .vote-participant-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(199, 125, 255, 0.7);
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: transparent;
+            color: #c77dff;
+            border: 2px solid #c77dff;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-bottom: 30px;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #c77dff;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .participants-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 15px;
+            }
+
+            .participant-card {
+                padding: 20px;
+                border-radius: 15px;
+            }
+
+            .photo-placeholder {
+                width: 120px;
+                height: 120px;
+                font-size: 2.5rem;
+            }
+
+            .participant-name {
+                font-size: 1.2rem;
+                margin-bottom: 15px;
+            }
+
+            .vote-participant-btn {
+                padding: 15px 35px;
+                font-size: 1.1rem;
+                width: 100%;
+            }
+
+            .back-btn {
+                padding: 10px 25px;
+                font-size: 0.95rem;
+                margin-bottom: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .participant-name {
+                font-size: 1.1rem;
+            }
+
+            .vote-participant-btn {
+                padding: 14px 30px;
+                font-size: 1rem;
+            }
+        }
+    </style>
 </head>
 <body>
 
-<section style="text-align: center; padding-top: 40px;">
+<section class="page-header">
     <a href="index.html#nominations" class="back-btn">← Назад к номинациям</a>
     <h1 class="section-title">🏆 ЗАВОЗ ГОДА</h1>
 </section>
@@ -23,7 +165,6 @@
             </div>
             <div class="participant-name">Лёха</div>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScJwSvbZOLUZBLRDIZq2LXKMP6-xa4X4birBnFPSyHkRjU4AQ/viewform?usp=pp_url&entry.1104963562=%D0%9B%D1%91%D1%85%D0%B0" target="_blank" class="vote-participant-btn">ГОЛОСОВАТЬ</a>
-            <a href="#" class="watch-btn">СМОТРЕТЬ ЗАВОЗ</a>
         </div>
 
         <!-- УЧАСТНИК 2 -->
@@ -33,7 +174,6 @@
             </div>
             <div class="participant-name">Ярик</div>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScJwSvbZOLUZBLRDIZq2LXKMP6-xa4X4birBnFPSyHkRjU4AQ/viewform?usp=pp_url&entry.1104963562=%D0%AF%D1%80%D0%B8%D0%BA" target="_blank" class="vote-participant-btn">ГОЛОСОВАТЬ</a>
-            <a href="#" class="watch-btn">СМОТРЕТЬ ЗАВОЗ</a>
         </div>
 
         <!-- УЧАСТНИК 3 -->
@@ -41,7 +181,6 @@
             <div class="photo-placeholder">👤</div>
             <div class="participant-name">Саня Иванов</div>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScJwSvbZOLUZBLRDIZq2LXKMP6-xa4X4birBnFPSyHkRjU4AQ/viewform?usp=pp_url&entry.1104963562=%D0%A1%D0%B0%D0%BD%D1%8F+%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2" target="_blank" class="vote-participant-btn">ГОЛОСОВАТЬ</a>
-            <a href="#" class="watch-btn">СМОТРЕТЬ ЗАВОЗ</a>
         </div>
 
         <!-- УЧАСТНИК 4 -->
@@ -49,7 +188,6 @@
             <div class="photo-placeholder">👤</div>
             <div class="participant-name">Яромир</div>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScJwSvbZOLUZBLRDIZq2LXKMP6-xa4X4birBnFPSyHkRjU4AQ/viewform?usp=pp_url&entry.1104963562=%D0%AF%D1%80%D0%BE%D0%BC%D0%B8%D1%80" target="_blank" class="vote-participant-btn">ГОЛОСОВАТЬ</a>
-            <a href="#" class="watch-btn">СМОТРЕТЬ ЗАВОЗ</a>
         </div>
 
         <!-- УЧАСТНИК 5 -->
@@ -59,7 +197,6 @@
             </div>
             <div class="participant-name">Миша</div>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScJwSvbZOLUZBLRDIZq2LXKMP6-xa4X4birBnFPSyHkRjU4AQ/viewform?usp=pp_url&entry.1104963562=%D0%9C%D0%B8%D1%88%D0%B0" target="_blank" class="vote-participant-btn">ГОЛОСОВАТЬ</a>
-            <a href="#" class="watch-btn">СМОТРЕТЬ ЗАВОЗ</a>
         </div>
 
         <!-- УЧАСТНИК 6 -->
@@ -67,7 +204,6 @@
             <div class="photo-placeholder">👤</div>
             <div class="participant-name">Талыч</div>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScJwSvbZOLUZBLRDIZq2LXKMP6-xa4X4birBnFPSyHkRjU4AQ/viewform?usp=pp_url&entry.1104963562=%D0%A2%D0%B0%D0%BB%D1%8B%D1%87" target="_blank" class="vote-participant-btn">ГОЛОСОВАТЬ</a>
-            <a href="#" class="watch-btn">СМОТРЕТЬ ЗАВОЗ</a>
         </div>
 
     </div>
